@@ -4,7 +4,7 @@ This repository is organized to keep coursework, projects, calculations, lab wor
 
 ## Courses
 
-- [ME 111 - Introduction to Mechanical Engineering](ME111/README.md)
+- [ME 111 - Introduction to Mechanical Engineering](Classes/ME111/README.md)
 
 Add one course folder at a time as coursework begins. Keep course-specific work under that course folder instead of mixing files across courses.
 
